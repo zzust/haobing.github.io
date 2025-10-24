@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人信息 - 云计算架构师</title>
+    <style>
+        /* 全局样式 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif;
+        }
+        
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: white;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* 头部样式 */
+        header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 40px 30px;
+            border-radius: 5px;
+            margin-bottom: 30px;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        
+        .personal-info h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .personal-info p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        .contact-info {
+            text-align: right;
+        }
+        
+        .contact-info p {
+            margin: 5px 0;
+        }
+        
+        /* 各部分样式 */
+        section {
+            margin-bottom: 30px;
+            padding: 20px;
+            border-left: 4px solid #2a5298;
+            background-color: #f9fafc;
+        }
+        
+        h2 {
+            color: #1e3c72;
+            margin-bottom: 15px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid #e0e6ed;
+        }
+        
+        /* 工作经历样式 */
+        .job {
+            margin-bottom: 20px;
+        }
+        
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+        }
+        
+        .company {
+            font-weight: bold;
+            color: #1e3c72;
+        }
+        
+        .date {
+            color: #666;
+            font-style: italic;
+        }
+        
+        .position {
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #444;
+        }
+        
+        ul {
+            padding-left: 20px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+        }
+        
+        /* 技术栈样式 */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 15px;
+        }
+        
+        .skill-category {
+            background-color: white;
+            padding: 15px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        
+        .skill-category h3 {
+            color: #1e3c72;
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+        
+        /* 响应式设计 */
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .contact-info {
+                text-align: center;
+                margin-top: 20px;
+            }
+            
+            .job-header {
+                flex-direction: column;
+            }
+            
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        /* 个人特点样式 */
+        .personal-traits {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        
+        .trait {
+            background-color: #e8f0fe;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            color: #1e3c72;
+        }
+        
+        /* 页脚样式 */
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #666;
+            font-size: 0.9rem;
+            border-top: 1px solid #e0e6ed;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-content">
+                <div class="personal-info">
+                    <h1>个人信息</h1>
+                    <p>云计算架构师 / 技术管理</p>
+                    <p>不积跬步无以至千里</p>
+                </div>
+                <div class="contact-info">
+                    <p>📞 15093274752</p>
+                    <p>✉️ hbky2012@163.com</p>
+                    <p>📍 河南郑州</p>
+                </div>
+            </div>
+        </header>
+        
+        <section id="basic-info">
+            <h2>基本信息</h2>
+            <div class="basic-details">
+                <p><strong>性别:</strong> 男</p>
+                <p><strong>出生年月:</strong> 1986年6月</p>
+                <p><strong>住址:</strong> 河南郑州</p>
+                <p><strong>学历:</strong> 科学硕士</p>
+                <p><strong>毕业时间:</strong> 2015年6月</p>
+                <p><strong>学校:</strong> 湖南大学</p>
+                <p><strong>专业:</strong> 电子科学与技术</p>
+            </div>
+        </section>
+        
+        <section id="job-intention">
+            <h2>研究方向</h2>
+            <p>云计算架构师，云计算技术管理，云计算产品管理等相关职位</p>
+        </section>
+        
+        <section id="work-experience">
+            <h2>工作经历</h2>
+            
+            <div class="job">
+                <div class="job-header">
+                    <span class="company">中兴通讯南京研发中心</span>
+                    <span class="date">2015.06 - 2017.06</span>
+                </div>
+                <div class="position">云计算研发工程师</div>
+                <ul>
+                    <li>参与公司电信级云平台的开发与维护</li>
+                    <li>负责公司云产品中块存储,镜像管理等的开发与维护工作</li>
+                    <li>参加openstack等开源峰会以及社区的代码贡献</li>
+                    <li>公司内部及客户现场故障定位</li>
+                    <li>出差客户现场支持公司云平台项目等</li>
+                </ul>
+            </div>
+            
+            <div class="job">
+                <div class="job-header">
+                    <span class="company">easystack(易捷行云)</span>
+                    <span class="date">2017.07 - 2022.10</span>
+                </div>
+                <div class="position">云计算高级研发工程师,云存储团队leader</div>
+                <ul>
+                    <li>带领团队负责公司云存储产品线中块存储,对象存储,文件存储,容灾,高性能云存储等云产品的设计开发与维护工作</li>
+                    <li>负责云存储产品线各云产品发布流程管控</li>
+                    <li>带领团队把云存储产品线各云产品进行容器化改造</li>
+                    <li>带领团队参与openstack等开源社区并贡献代码</li>
+                    <li>负责云存储团队建设</li>
+                </ul>
+            </div>
+            
+            <div class="job">
+                <div class="job-header">
+                    <span class="company">songshanlab(嵩山实验室)</span>
+                    <span class="date">2020.10 - 至今</span>
+                </div>
+                <div class="position">嵩山实验室项目负责人</div>
+                <ul>
+                    <li>领导嵩山实验室内生安全云原生平台组，负责任务统筹、团队管理、进度确认与跟进、对外交流等工作</li>
+                    <li>负责团队技术人员招聘，新员工培养等工作</li>
+                    <li>负责团队研发人员职业发展，团队建设，人员考核以及薪资评定</li>
+                    <li>参与团队研发部门的流程规范制定，推动团队研发部门工程技术文化的建设等工作</li>
+                    <li>嵩山实验室对外的协调等工作</li>
+                </ul>
+            </div>
+        </section>
+        
+        <section id="skills">
+            <h2>技术栈</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>OpenStack 技术</h3>
+                    <ul>
+                        <li>对openstack架构有着深入的理解，能根据需求单独开发需要的组件</li>
+                        <li>掌握openstack中存储相关的组件包括cinder,manila等进行过大量的二次开发</li>
+                        <li>理解openstack常用组件，包括nova，cinder，glance，neutron等，能很熟练的使用并调用接口</li>
+                    </ul>
+                </div>
+                
+                <div class="skill-category">
+                    <h3>Kubernetes 与容器技术</h3>
+                    <ul>
+                        <li>理解kubernetes工作流程,会使用k8s和helm进行集群的搭建</li>
+                        <li>对helm中ark,operator等技术比较了解,并能进行二次开发</li>
+                    </ul>
+                </div>
+                
+                <div class="skill-category">
+                    <h3>项目管理与团队领导</h3>
+                    <ul>
+                        <li>在以前的工作中有很多大型云平台项目开发的经历</li>
+                        <li>有能力使用敏捷的方法管理研发团队</li>
+                        <li>对 scrum敏捷软件开发有一定的理解</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <section id="personal-traits">
+            <h2>个人特点</h2>
+            <div class="personal-traits">
+                <span class="trait">做事认真负责</span>
+                <span class="trait">团队精神强</span>
+                <span class="trait">团队管理能力</span>
+                <span class="trait">乐于沟通</span>
+                <span class="trait">技术栈全面</span>
+                <span class="trait">对新技术有很强的兴趣</span>
+            </div>
+        </section>
+        
+        <footer>
+        </footer>
+    </div>
+</body>
+</html>
